@@ -1,48 +1,53 @@
-# Pizza Database Project
-
-## Project Details
-Project Name: Pizza Database
-Database Name: pizza_db
-
-## Prepared By
-Name: Sarvade Anjali
-Email: sarvadeanjali7@gmail.com
+# 🍕 Pizza Sales Analysis Project
 
 ## Project Overview
-The Pizza Database is a MySQL project that stores pizza orders, pizza types, categories, sizes, prices, and quantities.
-
-## Technologies Used
-- MySQL 8.0
-- MySQL Workbench
-
-## Database Tables
-1. orders – Order IDs, dates, and times.
-2. order_details – Order IDs, pizza IDs, and quantities.
-3. pizza_types – Pizza names, categories, and ingredients.
-4. pizzas – Pizza types, sizes, and prices.
+SQL project to explore pizza orders, sales performance, popular pizzas, and revenue.
 
 ## Project Objectives
-- Manage pizza orders.
-- Store pizza details.
-- Track prices and quantities.
-- Analyze pizza sales.
-- Explore order information using SQL.
+- Analyze total orders and quantities sold.
+- Identify popular pizzas and categories.
+- Compare sales by pizza size.
+- Study order trends by date and time.
+- Calculate sales revenue.
 
-## How to Run
-1. Open MySQL Workbench.
-2. Connect to MySQL.
-3. Open pizza_db(1).sql.
-4. Execute the SQL file.
-5. Refresh Schemas.
-6. Select pizza_db.
+## Tools and Technologies
+- MySQL
+- SQL
+- MySQL Workbench
+- Markdown
 
-## Useful SQL Queries
-USE pizza_db;
-SHOW TABLES;
-SELECT * FROM orders;
-SELECT * FROM order_details;
-SELECT * FROM pizza_types;
-SELECT * FROM pizzas;
+## Database Tables
+Database: pizza_db
+
+1. orders — order_id, date, time
+2. order_details — order_details_id, order_id, pizza_id, quantity
+3. pizza_types — pizza_type_id, name, category, ingredients
+4. pizzas — pizza_id, pizza_type_id, size, price
+
+## SQL Concepts Used
+SELECT, WHERE, ORDER BY, GROUP BY, JOIN, DISTINCT, COUNT(), SUM(), AVG(), MIN(), MAX(), aliases, date and time functions.
+
+## Key Analysis Areas
+- Total orders
+- Total pizzas sold
+- Total revenue
+- Best-selling pizzas
+- Sales by category
+- Sales by size
+- Orders by time and date
+- Average order value
+
+## Repository Structure
+ Mini Project_ Pizza Sales Analysis with sql 
+- pizza_db.sql
+- README.md
+  
+
+## About the Developer
+Developer: Sarvade Anjali
+Email: sarvadeanjali7@gmail.com
 
 ## Conclusion
-This project provides practical knowledge of MySQL, database management, and pizza sales analysis.
+This project demonstrates how SQL can explore sales data and produce useful business insights.
+
+
